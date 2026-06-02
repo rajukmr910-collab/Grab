@@ -10,3 +10,5 @@ addition
 
 
 *divison
+
+*percentage
