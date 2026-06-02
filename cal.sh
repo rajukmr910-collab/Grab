@@ -7,3 +7,6 @@ addition
 *substraction
 
 *multipuclation
+
+
+*divison
